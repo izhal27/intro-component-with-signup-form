@@ -30,7 +30,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Frontend Mentor Solution](https://www.frontendmentor.io/)
+- Solution URL: [Frontend Mentor Solution](https://www.frontendmentor.io/solutions/responsive-intro-component-with-sign-up-form-NDRjGh2W7D)
 - Live Site URL: [View Live Demo](https://izhal27.github.io/intro-component-with-signup-form/)
 
 ## My process
